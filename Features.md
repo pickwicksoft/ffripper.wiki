@@ -1,33 +1,6 @@
-## Formats
-The supported outputformats are:
-* aac
-* ac3
-* afc
-* aiff
-* asf
-* ast
-* au
-* avi
-* caf
-* eac3
-* flac
-* flv
-* m4a
-* m4v
-* mka
-* mkv
-* mov
-* mp2
-* mp3
-* mp4
-* mpg
-* oga
-* ogg
-* opus
-* spx
-* vob
-* voc
-* wav
-* webm
-* wma
-* wmv
+* 30+ [outputformats](https://github.com/ThePickwickClub/ffripper/wiki/Supported-formats#Outputformats)
+* Very fast ripping
+* Thread technologie
+* Simple to use GUI
+* Disc recognition
+* Metadata editor
