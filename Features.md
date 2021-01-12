@@ -1,5 +1,5 @@
 ## Formats
-The supported formats you can rip your CD to are:
+The supported outputformats are:
 * aac
 * ac3
 * afc
