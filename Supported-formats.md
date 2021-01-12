@@ -1,5 +1,5 @@
-## Formats
-The supported formats are:
+## Outputformats
+The supported outputformats are:
 * aac
 * ac3
 * afc
